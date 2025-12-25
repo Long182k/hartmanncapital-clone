@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json.schemastore.org/design-tokens",
+  "name": "Hartmann Capital Design System",
+  "version": "1.0.0",
+  "source": "https://hartmanncapital.com/",
+  "extractedAt": "2024-12-24",
+  
+  "colors": {
+    "background": {
+      "primary": "#080618",
+      "description": "Dark space/navy - main page background"
+    },
+    "text": {
+      "primary": "#ECF5FF",
+      "description": "Ice blue/off-white - headings, body, navigation"
+    },
+    "accent": {
+      "neonBlue": "#002FFF",
+      "neonBlueRgb": "rgb(0, 47, 255)",
+      "description": "Glow effects, tags, special section text"
+    },
+    "cta": {
+      "primary": "#1FA5FD",
+      "primaryRgb": "rgb(31, 165, 253)",
+      "description": "Primary CTA buttons (Contact, etc.)"
+    },
+    "glow": {
+      "radial": "radial-gradient(ellipse at center, rgba(0, 47, 255, 0.4) 0%, transparent 70%)",
+      "description": "Neon glow effect behind sections"
+    }
+  },
+
+  "typography": {
+    "fontFamily": {
+      "primary": "\"FK Grotesk Neue\", Arial, sans-serif",
+      "fallback": "\"Inter\", \"Space Grotesk\", Arial, sans-serif"
+    },
+    "heroHeading": {
+      "fontSize": "128px",
+      "lineHeight": "108.8px",
+      "lineHeightRatio": 0.85,
+      "letterSpacing": "-3.84px",
+      "fontWeight": "400"
+    },
+    "sectionHeading": {
+      "fontSize": "80px",
+      "lineHeight": "72px",
+      "lineHeightRatio": 0.9,
+      "letterSpacing": "-2.4px"
+    },
+    "cardHeading": {
+      "fontSize": "64px",
+      "lineHeight": "57.6px",
+      "lineHeightRatio": 0.9,
+      "letterSpacing": "-1.92px"
+    },
+    "bodyLarge": {
+      "fontSize": "24px",
+      "lineHeight": "31.2px",
+      "lineHeightRatio": 1.3
+    },
+    "navigation": {
+      "fontSize": "21.6px",
+      "lineHeight": "28.08px",
+      "lineHeightRatio": 1.3
+    },
+    "button": {
+      "fontSize": "17.6px"
+    }
+  },
+
+  "spacing": {
+    "container": {
+      "maxWidth": "100%",
+      "paddingX": "40px"
+    },
+    "section": {
+      "paddingY": {
+        "small": "60px",
+        "medium": "100px",
+        "large": "150px"
+      }
+    },
+    "grid": {
+      "gap": {
+        "small": "20px",
+        "medium": "32px",
+        "large": "40px"
+      }
+    },
+    "button": {
+      "paddingY": "8.8px",
+      "paddingX": "17.6px"
+    }
+  },
+
+  "effects": {
+    "borderRadius": {
+      "button": "2.2px",
+      "card": "0px"
+    },
+    "transition": {
+      "default": "0.35s cubic-bezier(0.62, 0.05, 0.01, 0.99)"
+    },
+    "glassmorphism": {
+      "backdrop": "blur(10px)",
+      "background": "rgba(8, 6, 24, 0.6)"
+    },
+    "scanlines": {
+      "enabled": true,
+      "opacity": 0.03,
+      "description": "CRT-style horizontal lines overlay"
+    },
+    "splineBackground": {
+      "enabled": true,
+      "type": "WebGL/Spline",
+      "description": "Interactive 3D particle/nebula field"
+    }
+  },
+
+  "components": {
+    "portfolioCard": {
+      "width": "370px",
+      "height": "370px"
+    },
+    "offeringCard": {
+      "behavior": "sticky-scroll"
+    }
+  },
+
+  "content": {
+    "hero": {
+      "heading": "The future belongs to those who prepare for it today",
+      "subheading": "Hartmann Capital is the institutional gateway to the new frontier of technology: Spatial Computing, AI & Longevity",
+      "cta": "Discover more"
+    },
+    "offerings": [
+      {
+        "title": "AI",
+        "description": "AI accelerates human potential"
+      },
+      {
+        "title": "AR and BCI",
+        "description": "Spatial computing and brain-computer interfaces"
+      },
+      {
+        "title": "Tokenization",
+        "description": "Digital asset infrastructure"
+      },
+      {
+        "title": "Longevity",
+        "description": "Extending human healthspan"
+      }
+    ],
+    "navigation": [
+      "AI",
+      "Longevity", 
+      "XR",
+      "Portfolio",
+      "Insights",
+      "Contact"
+    ],
+    "footer": {
+      "sections": ["Email", "Sitemap", "Legal", "Socials"]
+    }
+  }
+}
