@@ -1,31 +1,23 @@
-import Navigation from '@/components/Navigation'
-import Background from '@/components/Background'
+import Header from '@/components/Header'
 import Hero from '@/components/Hero'
-import Offerings from '@/components/Offerings'
-import FeaturedIn from '@/components/FeaturedIn'
+import Stats from '@/components/Stats'
+import MediaMarquee from '@/components/MediaMarquee'
 import Portfolio from '@/components/Portfolio'
-import Testimonials from '@/components/Testimonials'
-import Team from '@/components/Team'
-import NewsInsights from '@/components/NewsInsights'
-import CTASection from '@/components/CTASection'
+import CTA from '@/components/CTA'
 import Footer from '@/components/Footer'
 
 export default function Home() {
   return (
-    <main className="scanlines">
-      {/* Fixed elements */}
-      <Navigation />
-      <Background />
+    <main className="min-h-screen bg-black">
+      {/* Fixed Header */}
+      <Header />
       
       {/* Page sections */}
       <Hero />
-      <Offerings />
-      <FeaturedIn />
+      <Stats />
+      <MediaMarquee />
       <Portfolio />
-      <Testimonials />
-      <Team />
-      <NewsInsights />
-      <CTASection />
+      <CTA />
       <Footer />
     </main>
   )
