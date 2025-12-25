@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import AnimatedWaveBackground from './AnimatedWaveBackground'
 
 /**
  * Hero Component - Hartmann Capital Clone
@@ -21,37 +22,8 @@ export default function Hero() {
         backgroundColor: '#080618'
       }}
     >
-      {/* Blue wave effect - simulated with gradients */}
-      <div 
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          background: `
-            radial-gradient(ellipse 120% 60% at 20% 105%, rgba(31, 165, 253, 0.25) 0%, transparent 50%),
-            radial-gradient(ellipse 100% 50% at 80% 95%, rgba(0, 100, 180, 0.2) 0%, transparent 45%),
-            radial-gradient(ellipse 80% 40% at 50% 110%, rgba(31, 165, 253, 0.15) 0%, transparent 50%),
-            radial-gradient(ellipse 60% 30% at 70% 90%, rgba(0, 150, 200, 0.1) 0%, transparent 40%)
-          `
-        }}
-      />
-      
-      {/* Secondary wave layer */}
-      <div 
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          background: `
-            radial-gradient(ellipse 90% 45% at 30% 100%, rgba(0, 80, 150, 0.2) 0%, transparent 50%),
-            radial-gradient(ellipse 70% 35% at 90% 100%, rgba(31, 165, 253, 0.15) 0%, transparent 45%)
-          `
-        }}
-      />
-      
-      {/* Subtle top gradient for depth */}
-      <div 
-        className="absolute top-0 left-0 right-0 h-1/3 pointer-events-none"
-        style={{
-          background: 'linear-gradient(to bottom, rgba(8, 6, 24, 0.8) 0%, transparent 100%)'
-        }}
-      />
+      {/* Animated wave background */}
+      <AnimatedWaveBackground />
       
       {/* Content Container */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 lg:px-8 flex-1 flex flex-col justify-center pt-24">
